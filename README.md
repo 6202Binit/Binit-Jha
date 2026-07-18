@@ -4,16 +4,21 @@
 Backend Developer • AI Engineer • Generative AI Enthusiast
 </h3>
 
+<p align="center">
+Passionate about building scalable backend systems, AI-powered applications, and contributing to Open Source.
+</p>
+
 ---
 
 ## 🚀 About Me
 
-- 💼 Software Developer Intern @ Onefinnet
-- 🌱 Exploring **Distributed Systems, GenAI and MLOps**
-- 🤖 Building AI applications using **FastAPI, RAG, LLMs and PostgreSQL**
-- 💻 Backend Developer using **Go, Python and Java**
-- 📚 Solved **500+ DSA Problems**
-- 🎯 Goal: Become an AI & Backend Engineer
+- 💼 Former Software Developer Intern at **Onefinnet**
+- 💼 Former Software Developer Intern at **Ricoz**
+- 🤖 Passionate about **Backend Development, Artificial Intelligence, Generative AI and Distributed Systems**
+- 🌱 Currently exploring **LangGraph, LlamaIndex, Kubernetes, MLOps and Open Source**
+- 💻 Experienced in building scalable applications using **Go, Python (FastAPI), Java and PostgreSQL**
+- 🧩 Solved **500+ DSA problems** across LeetCode, GeeksforGeeks and HackerRank
+- 🎯 Goal: Build production-grade AI systems and contribute to impactful Open Source projects
 
 ---
 
@@ -21,33 +26,49 @@ Backend Developer • AI Engineer • Generative AI Enthusiast
 
 ### Languages
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
-
----
+<p>
+<img src="https://skillicons.dev/icons?i=java" />
+<img src="https://skillicons.dev/icons?i=go" />
+<img src="https://skillicons.dev/icons?i=python" />
+<img src="https://skillicons.dev/icons?i=javascript" />
+<img src="https://skillicons.dev/icons?i=html" />
+<img src="https://skillicons.dev/icons?i=css" />
+</p>
 
 ### Backend
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=FastAPI)
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue?style=for-the-badge&logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-black?style=for-the-badge&logo=mysql)
-
----
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi" />
+<img src="https://skillicons.dev/icons?i=spring" />
+<img src="https://skillicons.dev/icons?i=postgres" />
+<img src="https://skillicons.dev/icons?i=mysql" />
+<img src="https://skillicons.dev/icons?i=mongodb" />
+</p>
 
 ### Frontend
 
-![React](https://img.shields.io/badge/React-black?style=for-the-badge&logo=react)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss)
+<p>
+<img src="https://skillicons.dev/icons?i=react" />
+<img src="https://skillicons.dev/icons?i=tailwind" />
+<img src="https://skillicons.dev/icons?i=bootstrap" />
+</p>
+
+### Tools & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker" />
+<img src="https://skillicons.dev/icons?i=git" />
+<img src="https://skillicons.dev/icons?i=github" />
+<img src="https://skillicons.dev/icons?i=vscode" />
+<img src="https://skillicons.dev/icons?i=postman" />
+</p>
 
 ---
 
-### AI / GenAI
+## 🧠 AI / Generative AI
 
-- Retrieval-Augmented Generation (RAG)
 - Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
 - LangChain
 - Vector Databases
 - Machine Learning
@@ -57,31 +78,48 @@ Backend Developer • AI Engineer • Generative AI Enthusiast
 
 ## 🏆 Achievements
 
-- ✅ GATE Qualified
-- ✅ 500+ DSA Problems Solved
-- ✅ Backend Development using Go & FastAPI
-- ✅ Building Production-grade AI Applications
+- 🎓 Qualified **GATE**
+- 💻 Solved **500+ DSA Problems**
+- 🚀 Built scalable Backend & AI applications
+- 🌍 Beginning my Open Source contribution journey
 
 ---
 
 ## 🌱 Currently Learning
 
+- Distributed Systems
 - LangGraph
 - LlamaIndex
 - Kubernetes
-- Distributed Systems
-- Open Source Contributions
+- MLOps
+- Open Source Development
 
 ---
 
-## 📫 Connect With Me
+## 🌐 Connect With Me
 
-📧 **Email:** jhabinit98@gmail.com
+<p align="left">
 
-💼 **LinkedIn**
+<a href="https://github.com/6202Binit" target="_blank">
+<img src="https://skillicons.dev/icons?i=github" height="45"/>
+</a>
 
-https://www.linkedin.com/in/binit-kumar-jha-6b57a4236/
+<a href="https://www.linkedin.com/in/binit-kumar-jha-6b57a4236/" target="_blank">
+<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
+</a>
 
-🐙 **GitHub**
+<a href="mailto:jhabinit98@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
+</a>
 
-https://github.com/6202Binit# Binit-Jha
+<a href="https://leetcode.com/u/Binit_kumar_jha/" target="_blank">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" height="45"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+Thanks for visiting my profile ❤️
+</p>
