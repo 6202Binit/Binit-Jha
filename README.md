@@ -1,28 +1,32 @@
 <h1 align="center">Hi 👋, I'm Binit Kumar Jha</h1>
 
 <h3 align="center">
-Backend Developer • AI Engineer • Generative AI Enthusiast
+Backend Engineer • AI Engineer • Open Source Enthusiast
 </h3>
 
 <p align="center">
-Passionate about building scalable backend systems, AI-powered applications, and contributing to Open Source.
+Passionate about building scalable backend systems, AI-powered applications and solving real-world engineering problems.
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=6202Binit&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
 
 ---
 
 ## 🚀 About Me
 
-- 💼 Former Software Developer Intern at **Onefinnet**
-- 💼 Former Software Developer Intern at **Ricoz**
-- 🤖 Passionate about **Backend Development, Artificial Intelligence, Generative AI and Distributed Systems**
-- 🌱 Currently exploring **LangGraph, LlamaIndex, Kubernetes, MLOps and Open Source**
-- 💻 Experienced in building scalable applications using **Go, Python (FastAPI), Java and PostgreSQL**
-- 🧩 Solved **500+ DSA problems** across LeetCode, GeeksforGeeks and HackerRank
-- 🎯 Goal: Build production-grade AI systems and contribute to impactful Open Source projects
+- 💼 Former Software Developer Intern @ Onefinnet
+- 💼 Former Software Developer Intern @ Ricoz
+- 🤖 Passionate about Backend Engineering, Artificial Intelligence and Generative AI
+- 🌱 Currently learning Distributed Systems, LangGraph, LlamaIndex, Kubernetes and MLOps
+- 💻 Experienced with Go, Python (FastAPI), Java, PostgreSQL and React.js
+- 🧩 Solved **500+ DSA Problems**
+- 🎯 Building production-grade AI systems and contributing to Open Source
 
 ---
 
-## 💻 Tech Stack
+# 💻 Tech Stack
 
 ### Languages
 
@@ -53,39 +57,41 @@ Passionate about building scalable backend systems, AI-powered applications, and
 <img src="https://skillicons.dev/icons?i=bootstrap" />
 </p>
 
-### Tools & Technologies
+### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=docker" />
 <img src="https://skillicons.dev/icons?i=git" />
 <img src="https://skillicons.dev/icons?i=github" />
-<img src="https://skillicons.dev/icons?i=vscode" />
+<img src="https://skillicons.dev/icons?i=docker" />
 <img src="https://skillicons.dev/icons?i=postman" />
+<img src="https://skillicons.dev/icons?i=vscode" />
 </p>
 
 ---
 
-## 🧠 AI / Generative AI
+# 🧠 AI / GenAI
 
 - Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
 - LangChain
+- LangGraph
+- LlamaIndex
 - Vector Databases
 - Machine Learning
 - FastAPI AI Services
 
 ---
 
-## 🏆 Achievements
+# 🏆 Achievements
 
-- 🎓 Qualified **GATE**
-- 💻 Solved **500+ DSA Problems**
-- 🚀 Built scalable Backend & AI applications
-- 🌍 Beginning my Open Source contribution journey
+- 🎓 GATE Qualified
+- 💻 500+ DSA Problems Solved
+- 🚀 Backend Development using Go & FastAPI
+- 🤖 AI-powered Backend Systems
 
 ---
 
-## 🌱 Currently Learning
+# 🌱 Currently Learning
 
 - Distributed Systems
 - LangGraph
@@ -96,15 +102,57 @@ Passionate about building scalable backend systems, AI-powered applications, and
 
 ---
 
-## 🌐 Connect With Me
+# 📊 GitHub Statistics
 
-<p align="left">
+<p align="center">
 
-<a href="https://github.com/6202Binit" target="_blank">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=6202Binit&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=6202Binit&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=6202Binit&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=6202Binit&theme=tokyonight&no-frame=true&row=1&column=6"/>
+
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=6202Binit&theme=tokyo-night&hide_border=true"/>
+
+</p>
+
+---
+
+# 🌐 Connect With Me
+
+<p>
+
+<a href="https://github.com/6202Binit">
 <img src="https://skillicons.dev/icons?i=github" height="45"/>
 </a>
 
-<a href="https://www.linkedin.com/in/binit-kumar-jha-6b57a4236/" target="_blank">
+<a href="https://www.linkedin.com/in/binit-kumar-jha-6b57a4236/">
 <img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
 </a>
 
@@ -112,7 +160,7 @@ Passionate about building scalable backend systems, AI-powered applications, and
 <img src="https://skillicons.dev/icons?i=gmail" height="45"/>
 </a>
 
-<a href="https://leetcode.com/u/Binit_kumar_jha/" target="_blank">
+<a href="https://leetcode.com/u/Binit_kumar_jha/">
 <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" height="45"/>
 </a>
 
@@ -120,6 +168,8 @@ Passionate about building scalable backend systems, AI-powered applications, and
 
 ---
 
-<p align="center">
-Thanks for visiting my profile ❤️
-</p>
+<h3 align="center">
+
+⭐ Thanks for visiting my profile ⭐
+
+</h3>
