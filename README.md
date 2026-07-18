@@ -21,7 +21,7 @@ Passionate about building scalable backend systems, AI-powered applications and 
 - 🤖 Passionate about Backend Engineering, Artificial Intelligence and Generative AI
 - 🌱 Currently learning Distributed Systems, LangGraph, LlamaIndex, Kubernetes and MLOps
 - 💻 Experienced with Go, Python (FastAPI), Java, PostgreSQL and React.js
-- 🧩 Solved **600+ DSA Problems**
+- 🧩 Solved **500+ DSA Problems**
 - 🎯 Building production-grade AI systems and contributing to Open Source
 
 ---
